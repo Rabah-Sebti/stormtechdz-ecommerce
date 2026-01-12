@@ -10,8 +10,8 @@ import {
   useMap,
 } from "@vis.gl/react-google-maps";
 import { useEffect } from "react";
-const API_KEY = "AIzaSyBeEeKz4H-KQTFABe1UTs9h5KUlpqsZ10Q";
-
+// const API_KEY = "AIzaSyBeEeKz4H-KQTFABe1UTs9h5KUlpqsZ10Q";
+const API_KEY = process.env.NEXT_PUBLIC_GOOGLE_API_KEY;
 function ContactMapApi({ lat, lng }) {
   const [markerRef, marker] = useAdvancedMarkerRef();
   const center = {
